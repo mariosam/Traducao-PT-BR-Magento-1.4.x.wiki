@@ -18,7 +18,7 @@ A pagina deve recarregar ja com idioma brasileiro.
 Se nao funcionar, veja se os arquivos estao no diretorio correto,
 e atualize o cache do seu magento e do navegador.
 
-em caso de duvidas ou problemas use o forum.bragento.com.br
+em caso de duvidas ou problemas use o http://forum.bragento.com.br
 
 BONUS
 
